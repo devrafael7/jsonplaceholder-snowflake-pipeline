@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_posts
+    columns:
+      - name: post_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: user_id
+        data_tests:
+          - not_null
+
+  - name: stg_users
+    columns:
+      - name: user_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_posts_by_user
+    columns:
+      - name: user_id
+        data_tests:
+          - unique
+          - not_null

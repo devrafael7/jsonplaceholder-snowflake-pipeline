@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: jsonplaceholder
+    database: JSONPLACEHOLDER_DB
+    schema: BRONZE
+    tables:
+      - name: posts_raw
+      - name: users_raw
